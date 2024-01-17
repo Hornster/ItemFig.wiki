@@ -6,7 +6,7 @@
 - <a href="https://github.com/Hornster/ItemFig/wiki/Installation">Usage</a>
 
 ## What is ItemFig
-### A simple library for saving and readinc config for items in MC Forge.
+A simple library for saving and reading config for items in MC Forge with use of JSON.
 
 ## Current features:
 - Reading and saving config values from and to a config file in json format.
