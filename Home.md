@@ -1,4 +1,4 @@
-# Table of contents:
+## Table of contents:
 - <a href="https://github.com/Hornster/ItemFig/wiki/Home/_edit#what-is-itemfig">What is Itemfig</a>
 - <a href="https://github.com/Hornster/ItemFig/wiki/Home/_edit#current-features">Current Features</a>
 - <a href="https://github.com/Hornster/ItemFig/wiki/Home/_edit#current-limitations">Current Limitations</a>
