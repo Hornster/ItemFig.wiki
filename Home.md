@@ -3,7 +3,7 @@
 - <a href="https://github.com/Hornster/ItemFig/wiki/Home/_edit#current-features">Current Features</a>
 - <a href="https://github.com/Hornster/ItemFig/wiki/Home/_edit#current-limitations">Current Limitations</a>
 - <a href="https://github.com/Hornster/ItemFig/wiki/Installation">Installation</a>
-- <a href="https://github.com/Hornster/ItemFig/wiki/Installation">Usage</a>
+- <a href="https://github.com/Hornster/ItemFig/wiki/How-To-Use">Usage</a>
 
 ## What is ItemFig
 A simple library for saving and reading config for items in MC Forge with use of JSON.
