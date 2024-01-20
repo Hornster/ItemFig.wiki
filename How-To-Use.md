@@ -129,3 +129,6 @@ In order to read (and write) a config you need to call the `ItemFigApi.readConfi
 After reading the contents, you can access them with method `ItemFigApi.getItemConfig()`. You will have to cast it to given proper object type yourself, but since it uses the item's ID to find it, you know what you will get from there.
 
 That is all. From here, it is up to you what will you do with the retrieved config information. 
+
+
+Good luck and keep your feet on the ground! :j
