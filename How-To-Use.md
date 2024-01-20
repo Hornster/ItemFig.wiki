@@ -126,7 +126,7 @@ In order to read (and write) a config you need to call the `ItemFigApi.readConfi
 - if no config is present, it will recreate it using default values you provided in config objects hierarchy. The same applies to single missing objects or even missing fields in the objects. This includes newly added config objects.
 - it will, of course, read values from present config.
 
-After reading the contents, you can access them with method `ItemFigApi.getItemConfig()`. You will have to cast it to given proper object type yourself, but since it uses the item's ID to find it, you know what you will get from there.
+After reading the contents, you can access them with methods `ItemFigApi.getItemConfig()` or `ItemFigApi.<T>getItemConfigAutoCast()`. You will have to cast it (or provide cast type in place of `T` in `<T>` for the latter case) to given proper object type yourself, but since it uses the item's ID to find it, you know what you will get from there.
 
 That is all. From here, it is up to you what will you do with the retrieved config information. 
 
