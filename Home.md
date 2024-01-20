@@ -16,4 +16,6 @@ A simple library for saving and reading config for items in MC Forge with use of
 - Changing the location and name of the config file (extension can be only json tho).
 
 ## Current limitations
+What I am aware of and can think of and can do something about in the future:
 - For now everything is put in one config file.
+- You cannot change the path to the config file itself. It will just land in the config folder itself.
